@@ -19,14 +19,11 @@ Ich bin promovierter Geomorphologe und GeoAI Engineer. Ich verbinde Fernerkundun
 **Offen für Remote-Zusammenarbeit aus Armenien sowie Positionen in Deutschland.**
 
 <p align="center">
-  <img src="./assets/geoai-workflow.svg" alt="GeoAI-Zielarchitektur: Fernerkundung, Datenkuratierung, Modell-Lebenszyklus, Backend und Ergebnisse" width="100%" />
+<img src="./assets/workflow-clickable/top-left.svg" width="36.356%" alt="" /><a href="https://lnkd.in/p/dgBtwbdt" title="Fernerkundung – LinkedIn-Beitrag zur Sentinel-2-Verifizierung öffnen"><img src="./assets/workflow-clickable/earth-de.svg" width="26.788%" alt="Fernerkundung – LinkedIn-Beitrag zur Sentinel-2-Verifizierung öffnen" /></a><img src="./assets/workflow-clickable/top-right.svg" width="36.356%" alt="" /><br />
+<a href="https://lnkd.in/p/d6XSC9n9" title="Ergebnisse – LinkedIn-Video zum Prototyp öffnen"><img src="./assets/workflow-clickable/results-de.svg" width="29.659%" alt="Ergebnisse – LinkedIn-Video zum Prototyp öffnen" /></a><img src="./assets/workflow-clickable/center-de.svg" width="40.183%" alt="" /><a href="https://lnkd.in/p/dwtCJne7" title="Datenkuratierung – LinkedIn-Beitrag zur Qualitätskontrolle öffnen"><img src="./assets/workflow-clickable/curation-de.svg" width="29.659%" alt="Datenkuratierung – LinkedIn-Beitrag zur Qualitätskontrolle öffnen" /></a><br />
+<img src="./assets/workflow-clickable/bottom-left.svg" width="16.073%" alt="" /><a href="https://lnkd.in/p/dzy35eX5" title="Backend – LinkedIn-Beitrag zur Plattformarchitektur öffnen"><img src="./assets/workflow-clickable/backend-de.svg" width="27.554%" alt="Backend – LinkedIn-Beitrag zur Plattformarchitektur öffnen" /></a><img src="./assets/workflow-clickable/bottom-center.svg" width="12.246%" alt="" /><a href="https://lnkd.in/p/dNgzm8C5" title="Modell-Lebenszyklus – LinkedIn-Beitrag zur U-Net-Baseline öffnen"><img src="./assets/workflow-clickable/model-de.svg" width="27.554%" alt="Modell-Lebenszyklus – LinkedIn-Beitrag zur U-Net-Baseline öffnen" /></a><img src="./assets/workflow-clickable/bottom-right.svg" width="16.073%" alt="" /><br />
+<img src="./assets/workflow-clickable/footer-de.svg" width="99.500%" alt="" />
 </p>
-
-**Praxisbeispiele auf LinkedIn**
-
-| Fernerkundung | Datenkuratierung | Modell-Lebenszyklus | Backend | Ergebnisse |
-| :--- | :--- | :--- | :--- | :--- |
-| [Sentinel-2-Export & Prüfung ↗](https://lnkd.in/p/dgBtwbdt) | [50 qualitätsgeprüfte Bild-Masken-Paare ↗](https://lnkd.in/p/dwtCJne7) | [U-Net-Baseline & Evaluation ↗](https://lnkd.in/p/dNgzm8C5) | [FastAPI/PostGIS-Architektur ↗](https://lnkd.in/p/dzy35eX5) | [Video: Prototyp & Kartenansicht ↗](https://lnkd.in/p/d6XSC9n9) |
 
 ## Ausgewählte Engineering-Projekte
 
