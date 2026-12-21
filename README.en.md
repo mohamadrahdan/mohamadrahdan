@@ -19,7 +19,10 @@ I'm a GeoAI Engineer with a Ph.D. in Geomorphology. I combine remote sensing and
 **Open to remote collaboration from Armenia and positions in Germany.**
 
 <p align="center">
-  <img src="./assets/geoai-workflow-en.svg" alt="GeoAI target architecture: Earth observation, data curation, model lifecycle, backend and results" width="100%" />
+<img src="./assets/workflow-clickable/top-left.svg" width="36.356%" alt="" /><a href="https://lnkd.in/p/dgBtwbdt" title="Earth observation – open LinkedIn post on Sentinel-2 verification"><img src="./assets/workflow-clickable/earth-en.svg" width="26.788%" alt="Earth observation – open LinkedIn post on Sentinel-2 verification" /></a><img src="./assets/workflow-clickable/top-right.svg" width="36.356%" alt="" /><br />
+<a href="https://lnkd.in/p/d6XSC9n9" title="Results – open LinkedIn video of the prototype"><img src="./assets/workflow-clickable/results-en.svg" width="29.659%" alt="Results – open LinkedIn video of the prototype" /></a><img src="./assets/workflow-clickable/center-en.svg" width="40.183%" alt="" /><a href="https://lnkd.in/p/dwtCJne7" title="Data curation – open LinkedIn post on quality control"><img src="./assets/workflow-clickable/curation-en.svg" width="29.659%" alt="Data curation – open LinkedIn post on quality control" /></a><br />
+<img src="./assets/workflow-clickable/bottom-left.svg" width="16.073%" alt="" /><a href="https://lnkd.in/p/dzy35eX5" title="Backend – open LinkedIn post on platform architecture"><img src="./assets/workflow-clickable/backend-en.svg" width="27.554%" alt="Backend – open LinkedIn post on platform architecture" /></a><img src="./assets/workflow-clickable/bottom-center.svg" width="12.246%" alt="" /><a href="https://lnkd.in/p/dNgzm8C5" title="Model lifecycle – open LinkedIn post on U-Net baseline"><img src="./assets/workflow-clickable/model-en.svg" width="27.554%" alt="Model lifecycle – open LinkedIn post on U-Net baseline" /></a><img src="./assets/workflow-clickable/bottom-right.svg" width="16.073%" alt="" /><br />
+<img src="./assets/workflow-clickable/footer-en.svg" width="99.500%" alt="" />
 </p>
 
 ## Selected Engineering Projects

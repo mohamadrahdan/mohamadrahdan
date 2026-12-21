@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="238" viewBox="456 390 128 238" role="img" aria-labelledby="title desc">
+<title id="title">Workflow layout</title>
+<desc id="desc">Decorative diagram slice.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0A1B23" /><stop offset="1" stop-color="#102A31" /></linearGradient>
+  <linearGradient id="card-shade" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#061820" stop-opacity=".05" /><stop offset=".48" stop-color="#061820" stop-opacity=".13" /><stop offset="1" stop-color="#061820" stop-opacity=".9" /></linearGradient>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#A1E0D0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" /></marker>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#88C8BB" stroke-width=".5" opacity=".12" fill="none" /></pattern>
+  <clipPath id="card-0"><rect x="390" y="24" width="260" height="170" rx="13" /></clipPath><clipPath id="card-1"><rect x="742" y="206" width="260" height="170" rx="13" /></clipPath><clipPath id="card-2"><rect x="598" y="450" width="260" height="170" rx="13" /></clipPath><clipPath id="card-3"><rect x="182" y="450" width="260" height="170" rx="13" /></clipPath><clipPath id="card-4"><rect x="38" y="206" width="260" height="170" rx="13" /></clipPath>
+</defs>
+<rect x=".5" y=".5" width="1039" height="659" rx="16" fill="url(#bg)" stroke="#3E696D" />
+<rect x="1" y="1" width="1038" height="658" rx="16" fill="url(#grid)" />
+<circle cx="520" cy="323" r="112" stroke="#68AEA2" stroke-opacity=".18" stroke-width="1" fill="#0B2027" fill-opacity=".45" />
+<circle cx="520" cy="323" r="100" stroke="#68AEA2" stroke-opacity=".24" stroke-width=".9" stroke-dasharray="3 7" fill="none" />
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" text-anchor="middle">
+  <text x="520" y="317" font-size="34" fill="#E6F5EF" font-weight="650" letter-spacing="-1">GeoAI</text>
+  <text x="520" y="345" font-size="20" fill="#8DDEC8" font-weight="600">Workflow</text>
+  <text x="520" y="369" font-size="10" fill="#B5CDCA" letter-spacing="1.6">ZIELARCHITEKTUR</text>
+</g>
+<path d="M650 109 C735 110 845 140 872 206" fill="none" stroke="#88C8BB" stroke-opacity=".83" stroke-width="2" marker-end="url(#arrow)" />
+<path d="M872 376 C862 413 790 445 728 450" fill="none" stroke="#88C8BB" stroke-opacity=".83" stroke-width="2" marker-end="url(#arrow)" />
+<path d="M598 535 H442" fill="none" stroke="#88C8BB" stroke-opacity=".83" stroke-width="2" marker-end="url(#arrow)" />
+<path d="M312 450 C257 444 181 414 168 376" fill="none" stroke="#88C8BB" stroke-opacity=".83" stroke-width="2" marker-end="url(#arrow)" />
+<path d="M168 206 C198 148 301 109 390 109" fill="none" stroke="#88C8BB" stroke-opacity=".56" stroke-width="2" stroke-dasharray="4 6" marker-end="url(#arrow)" />
+<text x="271" y="121" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#B4DAD0" font-size="11">Feedback</text>
+<circle r="5" fill="#C8FFEB" stroke="#61B9AE" stroke-width="2">
+  <animateMotion path="M520 109 H650 C735 110 845 140 872 206 V376 C862 413 790 445 728 450 V535 H598 H442 H312 V450 C257 444 181 414 168 376 V206 C198 148 301 109 390 109 H520" dur="9s" repeatCount="indefinite" />
+</circle>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+</g>
+<text x="520" y="642" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#B5CFCA" font-size="11">Zielarchitektur · KI-generierte Illustrationen (keine Projektdaten) · schrittweise Entwicklung</text>
+</svg>
