@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://mohamadrahdan.github.io/">Interactive Portfolio</a></strong> ·
   <a href="https://www.linkedin.com/in/mo-rahdan-149554265/">LinkedIn</a> ·
   <a href="https://www.researchgate.net/profile/Mohamad-Rahdan-Mofrad">ResearchGate</a> ·
   <a href="https://www.kaggle.com/mohammadrahdanmofrad">Kaggle</a>
