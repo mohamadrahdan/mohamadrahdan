@@ -43,7 +43,7 @@ Ich bin promovierter Geomorphologe und GeoAI Engineer. Ich verbinde Fernerkundun
 
 Mein fachlicher Hintergrund liegt in der Geomorphologie und der Integration von Fernerkundung, GIS und KI zur Analyse von Naturgefahren. Der Fokus meiner aktuellen Engineering-Projekte liegt auf der Verbindung von Datenqualität, Modell-Lebenszyklus und nachhaltiger Softwarearchitektur.
 
-<details>
+<details open>
 <summary>Weitere ML- und GIS-Arbeiten</summary>
 
 - [Regression and feature engineering](https://github.com/mohamadrahdan/Regression-Model-Improving-Accuracy)
