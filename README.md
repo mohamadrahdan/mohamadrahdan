@@ -3,10 +3,13 @@
 </p>
 
 <p align="center">
+  <strong>Deutsch</strong> · <a href="./README.en.md">English</a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/mo-rahdan-149554265/">LinkedIn</a> ·
   <a href="https://www.researchgate.net/profile/Mohamad-Rahdan-Mofrad">ResearchGate</a> ·
-  <a href="https://www.kaggle.com/mohammadrahdanmofrad">Kaggle</a> ·
-  <a href="#english">English</a>
+  <a href="https://www.kaggle.com/mohammadrahdanmofrad">Kaggle</a>
 </p>
 
 ## Vom Geodatensatz zum nachvollziehbaren GeoAI-System
@@ -54,15 +57,3 @@ Mein fachlicher Hintergrund liegt in der Geomorphologie und der Integration von 
 - [Proximity analysis](https://www.kaggle.com/code/mohammadrahdanmofrad/proximity-analysis)
 
 </details>
-
----
-
-## English
-
-I'm a GeoAI Engineer with a Ph.D. in Geomorphology. I build modular and reproducible geospatial workflows by combining remote sensing, spatial data engineering, Python backend development and machine learning.
-
-My current work spans [GeoAI Platform](https://github.com/mohamadrahdan/GeoAI-Platform), [Dataset Curation](https://github.com/mohamadrahdan/geoai-dataset-curation) and [Engineering Lab](https://github.com/mohamadrahdan/geoai-engineering-lab).
-
-**Open to remote collaboration from Armenia and relocation to Germany.**
-
-[Let's connect on LinkedIn](https://www.linkedin.com/in/mo-rahdan-149554265/)
