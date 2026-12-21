@@ -43,7 +43,7 @@ I'm a GeoAI Engineer with a Ph.D. in Geomorphology. I combine remote sensing and
 
 My academic background is in geomorphology and the integration of remote sensing, GIS and AI for natural hazard analysis. My current engineering projects focus on connecting data quality, the model lifecycle and maintainable software architecture.
 
-<details>
+<details open>
 <summary>Additional ML and GIS work</summary>
 
 - [Regression and feature engineering](https://github.com/mohamadrahdan/Regression-Model-Improving-Accuracy)
