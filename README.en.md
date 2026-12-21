@@ -22,6 +22,12 @@ I'm a GeoAI Engineer with a Ph.D. in Geomorphology. I combine remote sensing and
   <img src="./assets/geoai-workflow-en.svg" alt="GeoAI target architecture: Earth observation, data curation, model lifecycle, backend and results" width="100%" />
 </p>
 
+**Engineering evidence on LinkedIn**
+
+| Earth observation | Data curation | Model lifecycle | Backend | Results |
+| :--- | :--- | :--- | :--- | :--- |
+| [Sentinel-2 export & verification ↗](https://lnkd.in/p/dgBtwbdt) | [50 quality-checked image–mask pairs ↗](https://lnkd.in/p/dwtCJne7) | [U-Net baseline & evaluation ↗](https://lnkd.in/p/dNgzm8C5) | [FastAPI/PostGIS architecture ↗](https://lnkd.in/p/dzy35eX5) | [Video: prototype & map view ↗](https://lnkd.in/p/d6XSC9n9) |
+
 ## Selected Engineering Projects
 
 | Project | Engineering Focus |
