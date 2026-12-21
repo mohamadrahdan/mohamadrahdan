@@ -22,6 +22,12 @@ Ich bin promovierter Geomorphologe und GeoAI Engineer. Ich verbinde Fernerkundun
   <img src="./assets/geoai-workflow.svg" alt="GeoAI-Zielarchitektur: Fernerkundung, Datenkuratierung, Modell-Lebenszyklus, Backend und Ergebnisse" width="100%" />
 </p>
 
+**Praxisbeispiele auf LinkedIn**
+
+| Fernerkundung | Datenkuratierung | Modell-Lebenszyklus | Backend | Ergebnisse |
+| :--- | :--- | :--- | :--- | :--- |
+| [Sentinel-2-Export & Prüfung ↗](https://lnkd.in/p/dgBtwbdt) | [50 qualitätsgeprüfte Bild-Masken-Paare ↗](https://lnkd.in/p/dwtCJne7) | [U-Net-Baseline & Evaluation ↗](https://lnkd.in/p/dNgzm8C5) | [FastAPI/PostGIS-Architektur ↗](https://lnkd.in/p/dzy35eX5) | [Video: Prototyp & Kartenansicht ↗](https://lnkd.in/p/d6XSC9n9) |
+
 ## Ausgewählte Engineering-Projekte
 
 | Projekt | Engineering-Fokus |
